@@ -1,0 +1,25 @@
+/* Career-focused refinements, loaded after the existing portfolio theme. */
+.hero-copy h1 { margin-bottom: 16px; }
+.hero-role {
+  margin: 0 0 19px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 12px;
+  row-gap: 5px;
+  color: #b9f6e9;
+  font-size: clamp(.99rem, 1.65vw, 1.2rem);
+  font-weight: 800;
+  line-height: 1.55;
+  letter-spacing: -.018em;
+}
+.hero-role .role-sep { color: #607995; font-weight: 400; }
+.hero-copy .hero-description { line-height: 1.8; }
+.nav-links a { min-height: 43px; display: inline-flex; align-items: center; }
+@media (max-width: 820px) {
+  .nav-links a { min-height: 46px; }
+}
+@media (max-width: 560px) {
+  .hero-role { gap: 4px 9px; font-size: .98rem; }
+  .hero-copy h1 { letter-spacing: -.065em; }
+}
