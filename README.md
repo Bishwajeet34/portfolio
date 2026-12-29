@@ -1,28 +1,18 @@
-# Bishwajeet Dutta — Data Analytics Portfolio
+# Bishwajeet Dutta | Data Science, AI/ML & AI Agents
 
-Career-focused portfolio for an aspiring Data Analyst currently pursuing an MCA (Data Science & Artificial Intelligence) at Manipal University Jaipur, **2026–2028**.
+[Portfolio](https://bishwajeet34.github.io/portfolio/) · MCA, Manipal University Jaipur (2026–2028)
 
-**Live website:** https://bishwajeet34.github.io/portfolio/
+Open index.html locally or serve this folder at /portfolio/. No build, API keys or backend are required. The homepage neural network is illustrative. The agent walkthrough uses sample data and performs no external actions.
 
-## Pages
+## Maintaining the portfolio
 
-- Home — introduction, current learning focus, education, and contact links
-- About — background and learning approach
-- Education — MCA degree details (currently pursuing)
-- Projects — future project directions, clearly marked as ideas (not completed work)
-- Certificates — a place to add verified credentials later
-- Contact — email, GitHub and LinkedIn
+- Edit projects.js to change the roadmap. Each record has a name, category, description, tools and status. Use an existing filter category. When work is published, add a verified HTTPS url, change status and link a write-up covering data, method, results and limitations. Display order follows array order.
+- In certificates.html replace the placeholder with a credential name, issuer, issue date and public verification URL. Put any public image in assets and give it descriptive alt text.
+- For a résumé, put a public PDF in assets and add a link to assets/resume.pdf with the download attribute inside hero-actions in index.html.
+- ai.css and ai.js extend the original theme. Keep the older root styles and scripts for cached pages. Update revision parameters when shipping edits.
+- Preview the six pages, keyboard menu, project filters, sample agent workflows and email links before merging. GitHub Pages serves main. Check the published site after deployment.
 
-## How to update your portfolio
-
-1. Edit the matching HTML file in the repository.
-2. Keep every claim accurate. Add a project only after it exists, with a clear problem, dataset, approach, code and findings.
-3. Add certifications only when completed and backed by a verification URL.
-4. GitHub Pages publishes from `main`. Prefer a feature branch and pull request before merging.
-5. Check the GitHub **Actions** tab for the `pages build and deployment` workflow. GitHub Pages updates can take a few minutes.
-6. Test the homepage and each subpage on desktop and mobile after publishing.
-
-## Theme and browser cache
+## Assets
 
 - Main modern stylesheet: `assets/portfolio-4f2db3db0ad7.css`
 - Shared modern JavaScript: `assets/portfolio-6f3d4234b393.js`
@@ -30,10 +20,3 @@ Career-focused portfolio for an aspiring Data Analyst currently pursuing an MCA 
 - Latest small career/accessibility refinements: `assets/portfolio-career-polish-20261128e.css`
 - Original root-level CSS/JS files are **intentionally retained** to keep browser-cached old HTML from appearing unstyled. Do not delete those legacy files casually.
 - Internal page links have a revision query parameter to help browsers pick up updated HTML.
-
-## Notes
-
-- The visual chart is a concept illustration, **not** results from a completed analytics project.
-- This static GitHub Pages site does not collect contact form submissions. Email, GitHub and LinkedIn links are the contact options.
-- `sitemap.xml` includes the six main pages. Submit the sitemap to a search engine webmaster console if desired; adding it does not guarantee search indexing.
-- The `404.html` file gives visitors a way back when a page is missing.
