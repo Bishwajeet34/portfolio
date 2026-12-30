@@ -22,7 +22,19 @@
   <script defer src="assets/portfolio-6f3d4234b393.js"></script>
   <title>About | Bishwajeet Dutta</title>
 <link rel="stylesheet" href="ai.css?rev=ai1">
-<script defer src="ai.js?rev=ai1"></script></head>
+<script defer src="ai.js?rev=ai1"></script>  <style>
+    .about-intro { display:grid; grid-template-columns:minmax(0,1fr) 32%; gap:5%; align-items:center }
+    .about-intro h1 { font-size:clamp(2.25rem,4.95vw,4.35rem); letter-spacing:-.055em }
+    .about-intro h1 span { display:block }
+    .portrait { width:100%; height:auto; display:block; border-radius:22px; outline:1px solid #64e6d070; outline-offset:6px; box-shadow:0 14px 45px #02102166 }
+    @media(max-width:760px){
+      .page-hero { padding:44px 0 32px }
+      .about-intro { grid-template-columns:1fr; gap:28px }
+      .portrait { grid-row:1; width:min(72%,285px); justify-self:center }
+      .about-intro h1 { font-size:clamp(1.75rem,8.2vw,2.85rem) }
+    }
+  </style>
+</head>
 <body id="top"><div id="scrollbar"></div>
 <a class="skip-link" href="#main">Skip to main content</a>
 <header class="site-header"><div class="container header-inner">
@@ -37,7 +49,9 @@
   <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu" type="button"><svg class="" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button></div>
 </div></header>
 <main id="main">
-<section class="page-hero"><div class="container reveal"><span class="eyebrow">01 / About me</span><h1>Curious about data. <span class="gradient-text">Inspired by intelligence.</span></h1><p class="section-summary">I'm Bishwajeet Dutta, an aspiring Data Scientist and AI enthusiast currently pursuing my Master of Computer Applications with a specialization in Data Science and Artificial Intelligence at Manipal University Jaipur.</p></div></section>
+<section class="page-hero"><div class="container about-intro reveal"><div><span class="eyebrow">01 / About me</span><h1>Curious about data. <span class="gradient-text">Inspired by intelligence.</span></h1><p class="section-summary">I'm Bishwajeet Dutta, an aspiring Data Scientist and AI enthusiast currently pursuing my Master of Computer Applications with a specialization in Data Science and Artificial Intelligence at Manipal University Jaipur.</p></div>
+    <img class="portrait" src="bishwajeet.jpg" alt="Bishwajeet Dutta" width="806" height="648" fetchpriority="high">
+  </div></section>
 <div class="page-content"><div class="container">
  <div class="story-layout"><article class="story-card reveal"><span class="eyebrow">My story</span><h2>What makes a task worth automating?</h2><p>I’m interested in everyday tasks where a tool can save time and a person can still check the result. A document assistant, for example, should point readers to the page behind each answer.</p><p>I'm developing my foundations in Python, SQL, statistics and data analysis while exploring machine learning, generative AI and AI agents.</p><p>I'm particularly interested in understanding how AI agents can use tools, interpret information, plan tasks and automate useful workflows.</p><p>My long-term goal is to build practical, responsible and reliable AI-powered applications that solve real-world problems.</p></article>
  <aside class="story-card story-focus reveal"><div><span class="focus-label">MY CURRENT DIRECTION / 2026</span><div class="focus-big">Learn deeply.<br>Think critically.<br>Build intelligently.</div></div><p>Data Science · Artificial Intelligence · Machine Learning · Generative AI · Agentic AI · Automation</p></aside></div>
